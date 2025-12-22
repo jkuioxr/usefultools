@@ -351,6 +351,10 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Progressive Web Apps (PWA) - From Beginner to Expert](https://www.udemy.com/course/progressive-web-apps-pwa-from-beginner-to-expert/) (paid)
 * [Progressive Web Apps (PWA) - The Complete Guide](https://www.udemy.com/course/progressive-web-app-pwa-the-complete-guide/) (paid)
 
+## Hardware
+
+* [PCB Prototype, Manufacturing, PCB Assembly, Turnkey Service](https://pcbassemblymfg.com): Solutions for all your hareware needs, from idear to schmatic, and whole product.
+
 ## Conferences
 
 * [A list of conferences talking about PWA](https://github.com/mobilehackersio/pwa-confs)
